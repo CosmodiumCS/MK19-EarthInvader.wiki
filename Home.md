@@ -54,6 +54,7 @@ And just like base64, we decode it the same way, using the key.
 
 Keep in mind, that if we provided the **wrong** key, the cipher will return something different, as the right key is required to decode the cipher:
 
+![image](https://user-images.githubusercontent.com/83854400/220995351-47586ea1-802d-46da-b176-5c793d6f698a.png)
 ![image](https://user-images.githubusercontent.com/83854400/220995249-0606b2ff-38cf-4d97-b05f-d11043dbcb6d.png)
 
 
