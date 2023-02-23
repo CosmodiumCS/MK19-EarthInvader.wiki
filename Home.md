@@ -15,7 +15,7 @@ Earth Invader (EI) is very simple to use, and the basic syntax looks like this:
 
 ![image](https://user-images.githubusercontent.com/83854400/220992719-ab748db6-7f1e-4f0e-84b3-4a98c4c868e1.png)
 
-### Decoding
+## Decoding
 
 Similarly, we can decode the thing you just encoded! This syntax looks like this:
 ```
@@ -30,7 +30,7 @@ Similarly, we can decode the thing you just encoded! This syntax looks like this
 
 ![image](https://user-images.githubusercontent.com/83854400/220992876-8825a8a7-23cd-4ae6-bc63-837b485fcb0f.png)
 
-### Using Keys
+## Using Keys
 
 Some ciphers require keys to be used, such as the Caesar Cipher. In this case, the key is a given integer. The syntax is basically the same, but with an added parameter of a number:
 
